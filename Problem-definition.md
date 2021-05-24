@@ -1,6 +1,8 @@
-## NEED STATEMENT
+## Need Statement
 A soap manufacturing industry requires a robot to simply pick and place soaps which is to
 be controlled by a mobile phone app to simplify the work and for their conveince.
+
+## **Problem Definition**
 |Sl No|Questions|Answers|O/P/C|
 |-----|---------|-------|-----|
 |1|What kind of goods would you prefer to be picked and placed?|Soaps is our product to be taken in use of.| O |
@@ -31,7 +33,7 @@ Build an automatic portable pick and place bot that will work on electricity alo
 The machine is portable that will lift the soaps and place it to the desired place
 
 
-## >>Identified FUNCTIONS
+## >>Identified Functions
 |Sl No|FUNCTIONS|
 |-----|---------|
 |1|The robot will function on batteries for maximum of 8 hours with battery backup|
@@ -47,7 +49,7 @@ through a mobile app with passwords for security reasons which will be accessibl
 
 
 
-## >>IDENTIFIED CONSTRAINTS
+## >>Identified Constraints
 |Sl No|CONSTRAINTS|
 |-----|-----------|
 |1|The soap is about 75g but 100g can be considered.|
