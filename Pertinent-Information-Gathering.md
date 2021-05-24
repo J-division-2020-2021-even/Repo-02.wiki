@@ -13,6 +13,8 @@ A soap manufacturing industry requires a robot to simply pick and place soaps wh
 * Automating this process helps to increase production rates. 
 * Pick and place robots handle repetitive tasks while freeing up human workers to focus on more complex work.
 
+![](https://4.imimg.com/data4/CA/YF/MY-8445550/pick-and-place-robotic-arm-500x500.jpg)
+
 
 ## **How pick and place robots work?**
 
