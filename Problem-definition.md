@@ -10,15 +10,15 @@ the objects of various shapes and sizes and places in the required position.
 |3|What are the dimensions of the box the soap is packed in? |25 * 20 * 25 centimeters| C |
 |4|The measure of height upto which the soap must be raised? |50 centimeter| C |
 |5|How and how long will you make the machine work? |For about 2 hours on electricity| F |
-|7|You want the machine to be stationary or portable? |It should be portable. We insist on the wheels.| O |
-|8|Whether you want the machine to be automatic or semiautomatic? |Automatic| O |
-|9|Would you like to have an indicator to check if the machine is on?|Yes|F|  
+|6|You want the machine to be stationary or portable? |It should be portable. We insist on the wheels.| O |
+|7|Whether you want the machine to be automatic or semiautomatic? |Automatic| O |
+|8|Would you like to have an indicator to check if the machine is on?|Yes|F|  
 |9|How much expense can you afford?|4000 Rupees|C|
 |10|How would you like to operate the machine? |A mobile app accessible to the staff only| F |
 |11|Do you want any kind of passwords to them? |Yes. We absolutely need it.| F |
-|11|How do you want the orientation of machine to be? |The robotic arm should multidirectional and smooth.| O |
-|12|Anything that you would like to add on? |The machine should have a fast pick.| O |
-|13|How many such machines would you like us to provide? |One for time being| C |
+|12|How do you want the orientation of machine to be? |The robotic arm should multidirectional and smooth.| O |
+|13|Anything that you would like to add on? |The machine should have a fast pick.| O |
+|14|How many such machines would you like us to provide? |One for time being| C |
 
 
 ## >>Identified Client Objectives
