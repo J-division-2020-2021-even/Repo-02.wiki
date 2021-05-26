@@ -19,7 +19,7 @@ the objects of various shapes and sizes and places in the required position.
 |12|How do you want the orientation of machine to be? |The robotic arm should multidirectional and smooth.| O |
 |13|Anything that you would like to add on? |The machine should have a fast pick.| O |
 |14|How many such machines would you like us to provide? |One for time being| C |
-|15|Are you ready to agree on a guarantee period of 2 years|Yes|C| 
+|15|Do you ready to agree on a guarantee period of 2 years?|Yes|C| 
 
 
 ## >>Identified Client Objectives
