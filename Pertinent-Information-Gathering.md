@@ -59,6 +59,12 @@ Let us see what the pick and place robot actually consists of:
 •	**Sensors**: They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole. Sensors involve touch sensors, IR sensor etc.
 
 •	**Controller**: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.
+|Sl.no|Electrical components|Mechanical component|Mechanism/working Principle Identified|Links|
+|-----|---------------------|--------------------|--------------------------------------|-----|
+|1.PICK AND PLACE MULTI-AXIS|Robotic ARM|Sensor, motor drive, AC servo motor	gripper	sophisticated sensor mechanism is used	https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
+2.DIY Arduino Robot Arm with Smartphone Control	3D printer, DC supply, Oscilloscope, Microcontroller board	shaft	Gripper mechanism is used for the collection of items	https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/
+3.Automatic Pneumatic Pick And Place Machine, 10-15 kW	Head Vacuum Detection system to detect components	Spring Loaded pick up nozzle	Automatic controlled	www.indiamart.com/proddetail/pneumatic-pick-and-place-machine-13901645455.html
+4.Basic pick N place robot	Easy-to-assemble wooden base, 9V battery snap, USB cable,Breadboard pins	End effector,Rover base	The basic function of a pick and place robot is done by its joints	https://www.elprocus.com/pick-n-place-robot/
 
 ## Working of a Basic Pick N Place Robot:
 The basic function of a pick and place robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the linear and rotational movement of the body and Degrees of movement imply the number of axis the body can move.
