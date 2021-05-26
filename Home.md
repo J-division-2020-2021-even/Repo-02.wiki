@@ -1,5 +1,6 @@
 # Welcome to the Repo-02 wiki!
 ## TEAM 2
+### **Need statement**: **Pick and place bot**
 ### TEAM INFORMATION
 
 |Name|USN|Roll No|Email id|Contact Number|Githubid|
