@@ -61,6 +61,8 @@ Let us see what the pick and place robot actually consists of:
 The basic function of a pick and place robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the linear and rotational movement of the body and Degrees of movement imply the number of axis the body can move.
  A Simple Pick N Place Robot
 A simple pick and place robot consists of two rigid bodies on a moving base, connected together with rotary joint. A rotary joint is a one which provides rotation in 360 degrees around any one of the axes.
+
+![](https://www.elprocus.com/wp-content/uploads/2013/09/A-Simple-Pick-and-Place-Robot.jpg)
 •	The bottom or the base is attached with wheels which provide linear movement.
 
 •	The 1st rigid body is fixed and supports the second rigid body to which the end effector is provided.
