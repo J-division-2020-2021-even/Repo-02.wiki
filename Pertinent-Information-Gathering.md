@@ -42,8 +42,7 @@ One of the most common type of pick and place robots is the **Robotic arm.**
 4. Also these automated arms produce better results, reduces injury and drives industry further. Most importantly using them has also helped in making processes more efficient and less noisy.
  Availability of robotic arms for monotonous and dangerous tasks has reserved human hands for critical and safer work, resulting in elevation of their value.
  This article aims to provide you with working of it, parts comprising it, its applications and projects related to this incredible technology.
-
-Working of pick and place robotic arm
+### **PICK N PLACE ROBOT**
 
 ![](https://tse3.mm.bing.net/th?id=OIP.pIG6gAX1a4SBOEU1cS5HggHaHa&pid=Api&P=0&w=300&h=300)
 
@@ -59,12 +58,14 @@ Let us see what the pick and place robot actually consists of:
 •	**Sensors**: They are used to sense the internal as well as the external state to make sure the robot functions smoothly as a whole. Sensors involve touch sensors, IR sensor etc.
 
 •	**Controller**: It is used to control the actuators based on the sensor feedback and thus control the motion of each and every joint and eventually the movement of the end effector.
-|Sl.no|Electrical components|Mechanical component|Mechanism/working Principle Identified|Links|
+>>_**COMPONENTS AND RESOURCES USED**_
+
+|Sl No|Electrical components|Mechanical component|Mechanism/working Principle Identified|Links|
 |-----|---------------------|--------------------|--------------------------------------|-----|
-|1.PICK AND PLACE MULTI-AXIS|Robotic ARM|Sensor, motor drive, AC servo motor	gripper	sophisticated sensor mechanism is used	https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/
-2.DIY Arduino Robot Arm with Smartphone Control	3D printer, DC supply, Oscilloscope, Microcontroller board	shaft	Gripper mechanism is used for the collection of items	https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/
-3.Automatic Pneumatic Pick And Place Machine, 10-15 kW	Head Vacuum Detection system to detect components	Spring Loaded pick up nozzle	Automatic controlled	www.indiamart.com/proddetail/pneumatic-pick-and-place-machine-13901645455.html
-4.Basic pick N place robot	Easy-to-assemble wooden base, 9V battery snap, USB cable,Breadboard pins	End effector,Rover base	The basic function of a pick and place robot is done by its joints	https://www.elprocus.com/pick-n-place-robot/
+|1.PICK AND PLACE MULTI-AXIS|Robotic ARM|Sensor, motor drive, AC servo motor|Gripper|Sophisticated sensor mechanism|	|https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/|
+|2.DIY Arduino Robot Arm with Smartphone Control|3D printer, DC supply, Oscilloscope, Microcontroller board|shaft|Gripper mechanism is used for the collection of items|https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/|
+|3.Automatic Pneumatic Pick And Place Machine, 10-15 kW|Head Vacuum Detection system to detect components|Spring Loaded pick up nozzle|Automatic controlled|www.indiamart.com/proddetail/pneumatic-pick-and-place-machine-13901645455.html|
+4.Basic pick N place robot|Easy-to-assemble wooden base, 9V battery snap, USB cable,Breadboard pins|End effector,Rover base|The basic function of a pick and place robot is done by its joints|https://www.elprocus.com/pick-n-place-robot/|
 
 ## Working of a Basic Pick N Place Robot:
 The basic function of a pick and place robot is done by its joints. Joints are analogous to human joints and are used to join the two consecutive rigid bodies in the robot. They can be rotary joint or linear joint. To add a joint to any link of a robot, we need to know about the degrees of freedom and degrees of movement for that body part. Degrees of freedom implement the linear and rotational movement of the body and Degrees of movement imply the number of axis the body can move.
@@ -107,22 +108,23 @@ Thus through simple RF communication, we can actually control a pick and place r
 ## **Practical Applications of Pick and Place Robot:**
 
 
-•	Defense Applications: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.
-•	Industrial Applications: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.
-•	Medical Applications: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy.
+* **Defense Applications**: It can be used for surveillance and also to pick up harmful objects like bombs and diffuse them safely.
+* **Industrial Applications**: These robots are used in manufacturing, to pick up the required parts and place it in correct position to complete the machinery fixture. It can be also used to place objects on the conveyer belt as well as pick up defective products from the conveyer belt.
+* **Medical Applications**: These robots can be used in various surgical operations like in joint replacement operations, orthopedic and internal surgery operations. It performs the operations with more precision and accuracy.
 
 
-Pick and place robotic arm is a system which can be designed in many different ways according to its applications. Further they heavily depend on joints, which are used to join the two consecutive rigid bodies in the robot and can be rotary joint or linear joint. Joints principally define the movement of the arm as they decide the degree of freedom of the components. Consequently, all robotic arm consists of following basic components.
+_Pick and place robotic arm is a system which can be designed in many different ways according to its applications. Further they heavily depend on joints, which are used to join the two consecutive rigid bodies in the robot and can be rotary joint or linear joint. Joints principally define the movement of the arm as they decide the degree of freedom of the components. Consequently, all robotic arm consists of following basic components._
 
 
 ![](https://tse4.mm.bing.net/th?id=OIP.LACjwz-yn5qwr3R7cLLmVwHaEr&pid=Api&P=0&w=250&h=158)
 
 
 Websites: -
-1. 6rivers.com
-2.https://www.elprocus.com/pick-n-place-robot/#:~:text=A%20simple%20pick%20and%20place,wheels%20which%20provide%20linear%20movement.
-2. https://engineering.eckovation.com/pick-place-robotic-arm/
- 3. YouTube.
+### 1. https://6river.com/what-is-a-pick-and-place-robot/
+### 2.https://www.elprocus.com/pick-n-place-robot/#:~:text=A%20simple%20pick%20and%20place,wheels%20which%20provide%20linear%20movement.
+### 3. https://engineering.eckovation.com/pick-place-robotic-arm/
+### 4. YouTube.
+### 5.https://youtu.be/1C_9PN-yDVg
 
 
 
