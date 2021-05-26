@@ -3,6 +3,8 @@
 
 A soap manufacturing industry requires a robot to simply pick and place soaps which is to be controlled by a mobile phone app to simplify their work and for their conveince.
 
+![](https://sastrarobotics.com/wp-content/uploads/2017/11/Pick-and-Place_Robot-Arm-1200x565.jpg)
+
 
 ##  **Pick and place bot**
 
