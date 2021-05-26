@@ -125,6 +125,7 @@ Websites: -
 ### 3. https://engineering.eckovation.com/pick-place-robotic-arm/
 ### 4. YouTube.
 ### 5.https://youtu.be/1C_9PN-yDVg
+### 6.https://youtu.be/AbtSegbV0tw
 
 
 
