@@ -1,6 +1,6 @@
-## Need Statement
-A soap manufacturing industry requires a robot to simply pick and place soaps which is to
-be controlled by a mobile phone app to simplify the work and for their conveince.
+# Need Statement
+RA is a robotics-based company working on a pick and place robot that can pick
+the objects of various shapes and sizes and places in the required position.
 
 ## **Problem Definition**
 |Sl No|Questions|Answers|O/P/C|
@@ -9,16 +9,16 @@ be controlled by a mobile phone app to simplify the work and for their conveince
 |2|What is the weight of your soap? |The soap is about 75g but 100g can be considered.| C |
 |3|What are the dimensions of the box the soap is packed in? |25 * 20 * 25 centimeters| C |
 |4|The measure of height upto which the soap must be raised? |50 centimeter| C |
-|5|How long will you make the machine work? |For about 8 hours| O |
-|6|Would you like the machine to run on electricity or batteries? |Electricity with a battery backup| F |
+|5|How long will you make the machine work? |For about 2 hours| O |
 |7|You want the machine to be stationary or portable? |It should be portable. We insist on the wheels.| O |
 |8|Whether you want the machine to be automatic or semiautomatic? |Automatic| O |
-|9|How would you like to operate the machine? |A mobile app accessible to the staff only| F |
+|9|How much expense can you afford?|4000 Rupees|C|
+How would you like to operate the machine? |A mobile app accessible to the staff only| F |
 |10|Do you want any kind of passwords to them? |Yes. We absolutely need it.| F |
 |11|How do you want the orientation of machine to be? |The robotic arm should multidirectional and smooth.| F |
-|12|Anything that you would like to add on? |The machine should have a fast pick.| F |
-|13|How many such machines would you like us to provide? |One for time being| O |
-|14|How much expense can you afford?|4000 Rupees|C|
+|12|Anything that you would like to add on? |The machine should have a fast pick.| O |
+|13|How many such machines would you like us to provide? |One for time being| C |
+|14|
 
 ## >>Identified Objectives
 |Sl No|OBJECTIVES|
