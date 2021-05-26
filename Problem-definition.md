@@ -19,6 +19,7 @@ the objects of various shapes and sizes and places in the required position.
 |12|How do you want the orientation of machine to be? |The robotic arm should multidirectional and smooth.| O |
 |13|Anything that you would like to add on? |The machine should have a fast pick.| O |
 |14|How many such machines would you like us to provide? |One for time being| C |
+|15|Are you ready to agree on a guarantee period of 2 years|Yes|C| 
 
 
 ## >>Identified Client Objectives
@@ -39,9 +40,10 @@ Build an automatic portable pick and place bot that will be multidirectional and
 |3|The height upto which the soap must be raised is about 50 cm|
 |4|The maximum cost of the machine should be 4000rupees|
 |5|Production one machine for time being|
+|6|The guarantee period of the machine if of 2 years|
 ### _Problem definition version 1.2_
 Build an automatic portable pick and place bot that will be multidirectional and smooth. It is an automatic machine that is portable.It will lift the soaps and place it to the desired place at the fastest rate.
-The soap that is to be lifted weighs about 75g but 100g can be considered. The dimensions of the machine will be 25 * 20 * 25 centimeters and can be raised to a height of 50cm.The cost of the machine will be about 4000 rupees. For the time being production of one machine is done.
+The soap that is to be lifted weighs about 75g but 100g can be considered. The dimensions of the machine will be 25 * 20 * 25 centimeters and can be raised to a height of 50cm.The cost of the machine will be about 4000 rupees. For the time being production of one machine is done at a guarantee period of 2 years.
 
 
 ## >>Identified Functions
@@ -53,7 +55,7 @@ The soap that is to be lifted weighs about 75g but 100g can be considered. The d
 |4|The mobile app will have a password for security reasons|
 ### _Problem definition version 1.3_
 Build an automatic portable pick and place bot that will be multidirectional and smooth. It is an automatic machine that is portable.It will lift the soaps and place it to the desired place at the fastest rate.
-The soap that is to be lifted weighs about 75g but 100g can be considered. The dimensions of the machine will be 25 * 20 * 25 centimeters and can be raised to height of 50cm.The cost of the machine will be about 4000 rupees. For the time being production of one machine is done.It will have an indicator when switched on.It will function on electricity for 2 hours with battery backup and will be controlled by a mobile app with passwords.
+The soap that is to be lifted weighs about 75g but 100g can be considered. The dimensions of the machine will be 25 * 20 * 25 centimeters and can be raised to height of 50cm.The cost of the machine will be about 4000 rupees. For the time being production of one machine is done at a guarantee period of 2 years.It will have an indicator when switched on.It will function on electricity for 2 hours with battery backup and will be controlled by a mobile app with passwords.
 
 
 
