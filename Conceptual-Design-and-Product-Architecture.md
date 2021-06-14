@@ -14,6 +14,23 @@
 |11|Indication(process completion)|
 |12|Movement of wheels/roller/conveyer chain|
 
-##2.2 Function Tree
+## 2.2 Function Tree
 ## 2.3 Function Cluster
-## 2.4 Sub-system handling
+
+## 2.4 Sub Systems identified
+1. Soap handling unit
+2. Mobile app unit
+3. Robot Handling unit
+## 2.3 Establishing Means-Morphological Chart
+|Sl No|Suubfunctions|Means 1|Means 2|Means 3|Means 4|
+|-----|-------------|-------|-------|-------|-------|
+|1|Sense the soap|infrared sensor|proximity sensors|Ultrasonic sensor|Photoelectric sensor|
+|2|Movement of the soaps|Robotic arm|conveyer belt|Pneumatic conveyer|Chute conveyer|
+|3|Mobile app connectivity|Bluetooth|USB-cable|Wi-fi|modem and VPN|
+|4|Movement of robotic arm|DC motors and stepper motors|bearings|servo wheels|Electroactive polymers|
+|5|Movement of robot|Wheels|Conveyer chain|Rollers|lathe machines|
+|6|Hold the soap tightly and release it|	Gripper	Robotic clamp|Edge clamp|Vacuum suction|
+|7|Signals to sense,hold,move,release soaps,start machine|Remote control|ATmega16microcontroller|IR transceivers|transduser|
+|8|Movement of wheels/roller/conveyer chain|DC motor connection|	
+|9|Indication (process completetion)|Buzzer|LED lights|Speaker|LCD screen display|
+
