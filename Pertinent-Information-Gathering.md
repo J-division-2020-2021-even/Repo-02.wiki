@@ -62,7 +62,7 @@ Let us see what the pick and place robot actually consists of:
 
 |Sl No|Electrical components|Mechanical component|Mechanism/working Principle Identified|Links|
 |-----|---------------------|--------------------|--------------------------------------|-----|
-|1.PICK AND PLACE MULTI-AXIS|Robotic ARM|Sensor, motor drive, AC servo motor|Gripper|Sophisticated sensor mechanism|	|https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/|
+|1.PICK AND PLACE MULTI-AXIS Robotic ARM|Sensor, motor drive, AC servo motor|Gripper|Sophisticated sensor mechanism|https://microcontrollerslab.com/pick-place-multi-axis-robotic-arm-arduino/|
 |2.DIY Arduino Robot Arm with Smartphone Control|3D printer, DC supply, Oscilloscope, Microcontroller board|shaft|Gripper mechanism is used for the collection of items|https://howtomechatronics.com/tutorials/arduino/diy-arduino-robot-arm-with-smartphone-control/|
 |3.Automatic Pneumatic Pick And Place Machine, 10-15 kW|Head Vacuum Detection system to detect components|Spring Loaded pick up nozzle|Automatic controlled|www.indiamart.com/proddetail/pneumatic-pick-and-place-machine-13901645455.html|
 4.Basic pick N place robot|Easy-to-assemble wooden base, 9V battery snap, USB cable,Breadboard pins|End effector,Rover base|The basic function of a pick and place robot is done by its joints|https://www.elprocus.com/pick-n-place-robot/|
@@ -119,7 +119,7 @@ _Pick and place robotic arm is a system which can be designed in many different 
 ![](https://tse4.mm.bing.net/th?id=OIP.LACjwz-yn5qwr3R7cLLmVwHaEr&pid=Api&P=0&w=250&h=158)
 
 
-Websites: -
+### Credit Sources:
 ### 1. https://6river.com/what-is-a-pick-and-place-robot/
 ### 2.https://www.elprocus.com/pick-n-place-robot/#:~:text=A%20simple%20pick%20and%20place,wheels%20which%20provide%20linear%20movement.
 ### 3. https://engineering.eckovation.com/pick-place-robotic-arm/
