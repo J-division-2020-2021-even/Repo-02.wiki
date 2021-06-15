@@ -36,6 +36,22 @@
 |8|Movement of wheels|roller![](https://tse1.mm.bing.net/th?id=OIP.sUw3nN2Krtk6QRhthE7PcgHaFj&pid=Api&P=0&w=213&h=160)|conveyer chain![](https://tse4.mm.bing.net/th?id=OIP.LPUe82E1I4gCGGmvNiAIfAHaFj&pid=Api&P=0&w=213&h=161)|DC motor connection![](https://tse1.mm.bing.net/th?id=OIP.9uHDQDs4SsGSw-yKUwqZ-wHaFj&pid=Api&P=0&w=211&h=159)|	
 |9|Indication (process completetion)|Buzzer![](https://tse2.mm.bing.net/th?id=OIP.ENQXvL80OGHHrd72FMB6nwHaHa&pid=Api&P=0&w=300&h=300)|LED lights![](https://tse3.mm.bing.net/th?id=OIP.ev_-RBUgufxK19aOaqI4CgHaHa&pid=Api&P=0&w=300&h=300)|Speaker![](https://tse3.mm.bing.net/th?id=OIP.RUxTmDM_mUmBB038LWqzlQHaFj&pid=Api&P=0&w=219&h=165)|LCD screen display![](https://tse1.mm.bing.net/th?id=OIP.0S649dQ-DQS5RC5owEv8UAHaHa&pid=Api&P=0&w=300&h=300)|
 ## 2.6 Concept Generation
+### 2.6.1
+## **Concept 1**
+![](https://www.linkpicture.com/q/Concept-1.jpeg)
+### 2.6.2
+## **Concept 2**
+![](https://www.linkpicture.com/q/Screenshot-145_3.png)
+### 2.6.3
+## **Concept 3**
+![](https://www.linkpicture.com/q/Concept-3.jpeg)
+### 2.6.4
+## **Concept 4**
+![](https://www.linkpicture.com/q/Concept-4.jpeg)
+
+
+
+
 
 
 
