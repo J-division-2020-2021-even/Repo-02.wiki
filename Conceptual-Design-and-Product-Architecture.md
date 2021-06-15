@@ -15,7 +15,9 @@
 |12|Movement of wheels/roller/conveyer chain|
 
 ## 2.2 Function Tree
+https://www.linkpicture.com/q/Screenshot-137_1.png
 ## 2.3 Function Cluster
+https://www.linkpicture.com/q/Screenshot-135.png
 
 ## 2.4 Sub Systems identified
 1. Soap handling unit
