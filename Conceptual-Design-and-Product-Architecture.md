@@ -15,7 +15,7 @@
 |12|Movement of wheels/roller/conveyer chain|
 
 ## 2.2 Function Tree
-![](https://www.linkpicture.com/q/Screenshot-137_1.png)
+![](https://www.linkpicture.com/q/Screenshot-141.png)
 ## 2.3 Function Cluster
 ![](https://www.linkpicture.com/q/Screenshot-138.png)
 
@@ -23,7 +23,7 @@
 1. Soap handling unit
 2. Mobile app unit
 3. Robot Handling unit
-## 2.3 Establishing Means-Morphological Chart
+## 2.5 Establishing Means-Morphological Chart
 |Sl No|Suubfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|-------------|-------|-------|-------|-------|
 |1|Sense the soap|infrared sensor|proximity sensors|Ultrasonic sensor|Photoelectric sensor|
@@ -35,4 +35,7 @@
 |7|Signals to sense,hold,move,release soaps,start machine|Remote control|ATmega16microcontroller|IR transceivers|transduser|
 |8|Movement of wheels/roller/conveyer chain|DC motor connection|	
 |9|Indication (process completetion)|Buzzer|LED lights|Speaker|LCD screen display|
+## 2.6 Concept Generation
+
+
 
