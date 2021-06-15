@@ -26,7 +26,7 @@
 ## 2.5 Establishing Means-Morphological Chart
 |Sl No|Suubfunctions|Means 1|Means 2|Means 3|Means 4|
 |-----|-------------|-------|-------|-------|-------|
-|1|Sense the soap|infrared sensor|proximity sensors|Ultrasonic sensor|Photoelectric sensor|
+|1|Sense the soap|infrared sensor![](https://tse3.mm.bing.net/th?id=OIP.JCO18-R-gw30Ud7S1tR7ggHaH6&pid=Api&P=0&w=300&h=300)|proximity sensors|Ultrasonic sensor|Photoelectric sensor|
 |2|Movement of the soaps|Robotic arm|conveyer belt|Pneumatic conveyer|Chute conveyer|
 |3|Mobile app connectivity|Bluetooth|USB-cable|Wi-fi|modem and VPN|
 |4|Movement of robotic arm|DC motors and stepper motors|bearings|servo wheels|Electroactive polymers|
