@@ -16,10 +16,10 @@
 
 |Sl No|	Name of the Part|Material|Description|Quantity Of the materials|Fabrication process|	
 |-----|-----------------|--------|-----------|-------------------------|-------------------|
-|1|Robotic Arm shoulder|Acrylic sheet||1|	
-|2|Robotic Arm elbow|||1|	
-|3|Robotic Arm wrist|||1|	
-|4|Sensor||Infrared sensors|1|
+|1|Robotic Arm shoulder|Acrylic sheet||1|Cutting and bending|	
+|2|Robotic Arm elbow|Acrylic sheet||1|Cutting and bending|
+|3|Robotic Arm wrist|Acrylic sheet||1|Cutting and bending|
+|4|Sensor||Infrared sensors|1||
 |5|Gripper|Acrylic||1|
 |6|Servo motors||Micro|4|		
 |7|Big Nuts|Metals||8|	
