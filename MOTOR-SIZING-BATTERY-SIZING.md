@@ -5,25 +5,25 @@
 
 **Inner radius of wheel**=0.5cm, **Height**=1cm 
 
-**Volume of wheel**=3.14*{(1.75^ 2) *1.5-(0.5^ 2) *1}  =13.63cm^3 
+**Volume of wheel**=3.14 x {(1.75^ 2) x 1.5-(0.5^ 2) x 1}  =13.63cm^3 
 
 **Density of rubber**=1.522g/cm^ 3 
 
-**Mass of Wheel=Volume*Density**=20.7591g=0.020759kg 
+**Mass of Wheel=Volume x Density**=20.7591g=0.020759kg 
 
 **Acceleration due to gravity**= 9.8m/s^2 
 
-**Force**=Mass*Acceleration
+**Force**=Mass x Acceleration
 
-**F**=0.020759*9.8=0.2034N 
+**F**=0.020759 x 9.8=0.2034N 
 
 r=0.0175m 
 
-**Torque=Force*Radius** =0.2034*0.0175=0.00356Nm=0.0356kgcm 
+**Torque=Force x Radius** =0.2034 x 0.0175=0.00356Nm=0.0356kgcm 
 
 **FOS=2**
 
-**Required torque**=T*FOS=0.021*2=0.0712kgcm 
+**Required torque**=T x FOS=0.021 x 2=0.0712kgcm 
 
 >_Thus, we need a DC motor of 1000 rpm_
 
@@ -35,25 +35,24 @@ r=0.0175m
 
 **length**=10cm **breadth**=4cm **height**=3cm 
 
-**Volume**=l*b*h= (10*4*3) -(9.5*3.5*2.5) =120-83.125=36.875cm^3 
+**Volume**=l x b x h= (15*4*3) -(14.5*3.5*2.5) =180-126.875=53.125cm^3 
 
 **Density of acrylic sheet**=1.185g/cm^2 
 
-**Mass of parts=Density*Volume**=43.6968g=0.0436kg 
-
+**Mass of parts=Density*Volume**=63.9531g=0.06295kg 
 **Acceleration due to gravity**=9.8m/s^2 
 
-**Force=Mass*Acceleration**=0.04369*9.8 
+**Force=Mass x Acceleration**=0.06295 x 9.8 
 
-**F**=0.4281N 
+**F**=0.61694N 
 
-l=10cm=0.1m 
+l=15cm=0.15m 
 
-**Torque=F*l** =0.4281*0.1=0.0428Nm=0.428kgcm 
+**Torque=F x l** =0.61694 x 0.15=0.09254Nm=0.9254kgcm 
 
-**FOS=2**
+**FOS=1.5**
 
-**Required Torque**=T*FOS=*2=0.428*2=0.856kgcm 
+**Required Torque**=T x FOS=0.9254*1.5=1.388116kgcm 
 
 >>>_Thus, we require a Tower Pro SG-90 servo motor._
 
