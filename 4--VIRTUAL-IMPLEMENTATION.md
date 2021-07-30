@@ -1,8 +1,20 @@
 # 3D MODELLING
+
 ## 1.ROBOT HANDLING UNIT
 ![](https://www.linkpicture.com/q/Screenshot-182_1.png)
 ## 2.SOAP HANDLING UNIT
 ![](https://www.linkpicture.com/q/Screenshot-180_2.png)
+
+# INTEGRATED UNIT
+## VIEW 1.
+![](https://www.linkpicture.com/q/Screenshot-187_1.png)
+## VIEW 2.
+![](https://www.linkpicture.com/q/Screenshot-188_3.png)
+## VIEW 3.
+![](https://www.linkpicture.com/q/Screenshot-192.png)
+## VIEW 4.
+![](https://www.linkpicture.com/q/Screenshot-189_3.png)
+
 
 # CIRCUIT DIAGRAM
 ## 1.ROBOT HANDLING UNIT
